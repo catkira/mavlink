@@ -61,6 +61,11 @@
     messages: 52000 - 52099
     commands: 52000 - 52099
   -->
+  <include>zerophase.xml</include>
+  <!-- ras_a.xml range of IDs:
+    messages: 55000 - 55999
+    commands: 55000 - 55999
+  -->
   <!--Reserved range of IDs: contact james@auturgy.com.au
     messages: 52100 - 52499
     commands: 52100 - 52499

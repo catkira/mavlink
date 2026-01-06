@@ -7,13 +7,14 @@
   <messages>
     <message id="55000" name="SKYNET_TELEM">
       <description>Skynet Telemetry</description>
-      <field type="uint8_t" name="rssi"/>
-      <field type="int16_t" name="snr"/>
-      <field type="uint32_t" name="rf_freq"/>
-      <field type="uint32_t" name="link_bw"/>
-      <field type="uint32_t" name="link_rate"/>
-      <field type="int16_t" name="cpu_temp"/>
-      <field type="int16_t" name="board_temp"/>
+      <field type="uint8_t" name="gain_1"/>
+      <field type="uint8_t" name="gain_2"/>
+      <field type="int16_t" name="snr_1"/>
+      <field type="int16_t" name="snr_2"/>
+      <field type="int16_t" name="noise"/>
+      <field type="uint32_t" name="rx_freq"/>
+      <field type="uint16_t" name="bler"/>
+      <field type="uint16_t" name="vcxo"/>
     </message>
   </messages>
 </mavlink>
